@@ -1,1 +1,1 @@
-Welcome to the xxsdxx757 wiki!
+Welcome to the xxsdxx757 wiki! [link](https://mail.ru)
